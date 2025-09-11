@@ -1,5 +1,3 @@
-Diagrama de casos de uso
-
 Julian Ryu Takeda RA:22.224.030-1
 Vinicius Duarte RA:22.224.020-2
 João Pedro Sabino Garcia RA:22.224.032-7
