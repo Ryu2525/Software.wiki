@@ -8,3 +8,5 @@ Diagrama de Caso de Uso
 <img width="722" height="209" alt="image" src="https://github.com/user-attachments/assets/e1c4c372-f6a9-4d2f-bf74-245443f3882d" />
 
 Diagrama de Classes
+
+<img width="1096" height="590" alt="image" src="https://github.com/user-attachments/assets/cce27b36-84e6-4a77-b7ad-c1a184d2d341" />
