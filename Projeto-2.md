@@ -19,14 +19,20 @@ Matheus Dourado Valle RA:22.224.023-6
 <img width="627" height="784" alt="image" src="https://github.com/user-attachments/assets/aa18841d-e860-4222-b4df-6d37639c4e95" /><br>
 
 <h1>Diagrama de Classes</h1><br>
-<img width="1096" height="590" alt="image" src="https://github.com/user-attachments/assets/cce27b36-84e6-4a77-b7ad-c1a184d2d341" /><br>
+<img width="1100" height="559" alt="image" src="https://github.com/user-attachments/assets/c5f45573-b4a9-4044-aa4e-80eee08975cc" /><br>
 
 <h1>Diagrama de sequencia</h1>
-<img width="957" height="595" alt="image" src="https://github.com/user-attachments/assets/9e4a56d0-5b97-4688-a50c-1bff3d301eb7" /><br>
-<img width="943" height="584" alt="image" src="https://github.com/user-attachments/assets/3e4665d0-8591-4205-bf8b-4ba4861b4449" /><br>
-<img width="784" height="770" alt="image" src="https://github.com/user-attachments/assets/52ce1920-2a6e-4bd5-a149-b7f302e33ce7" /><br>
+<img width="985" height="566" alt="image" src="https://github.com/user-attachments/assets/492bc4fc-3b32-406f-a93e-f7427c54c797" /><br>
+<img width="914" height="564" alt="image" src="https://github.com/user-attachments/assets/e59a1819-726d-4844-a76c-30a97dddf98b" /><br>
+<img width="756" height="762" alt="image" src="https://github.com/user-attachments/assets/8fa96102-5137-404a-a678-d052c9cc4b3c" /><br>
+<img width="698" height="548" alt="image" src="https://github.com/user-attachments/assets/061739c9-ba3c-4a50-8fff-f8673a53f8e9" /><br>
 
-<h1>Diagrama de Estado</h1>
+<h1>Diagrama de Estado</h1><br>
 
+<h1>Diagrama de Atividades</h1><br>
+
+<h1>Diagrama de Componentes e Implantação</h1>
+<img width="702" height="624" alt="image" src="https://github.com/user-attachments/assets/8afc0dc9-8fd7-42a0-aa76-ac7264c7fad4" /><br>
+<img width="914" height="638" alt="image" src="https://github.com/user-attachments/assets/7665a00a-8d9f-4408-a508-660268ca5ad3" /><br>
 
 
